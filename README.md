@@ -28,3 +28,5 @@
 [Operations](OPERATIONS.md)
 
 [תוכן העניינים לכל הכרכים](contents.html) · [Corpus operations](CORPUS-OPERATIONS.md)
+
+[Stage 2 verification and operations](stage2-review/OPERATIONS.md)

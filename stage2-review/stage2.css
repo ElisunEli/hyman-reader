@@ -1,0 +1,24 @@
+/* Keep the underlying OCR text and hrefs intact. Distinct underline patterns supplement color. */
+.s2-panel,.s2-dialog{font:1rem/1.55 system-ui,sans-serif;color:#252117;background:#fffdf6;box-sizing:border-box;overflow-wrap:anywhere}
+.s2-panel{border:1px solid #9e9580;border-radius:.45rem;padding:.75rem;margin-block:0 1rem}
+.s2-panel h2,.s2-dialog h2{font-size:1.15rem;line-height:1.4;margin:0 0 .6rem}
+.s2-panel select,.s2-panel input,.s2-dialog button{font:inherit;accent-color:#174c70}
+.s2-panel select{max-width:100%;padding:.25rem;min-height:44px;background:#fff;color:#252117;border:1px solid #827a69;border-radius:.2rem}
+.s2-checkbox{display:flex;align-items:center;gap:.4rem;min-height:44px;cursor:pointer}
+.s2-checkbox input{inline-size:1.25rem;block-size:1.25rem;margin:0}
+.s2-panel summary{cursor:pointer;padding-block:.3rem}
+.s2-legend{list-style:none;padding:0;margin:.35rem 0;display:flex;flex-wrap:wrap;gap:.45rem .75rem}
+.s2-legend li{margin:0}.s2-note{font-size:.85rem;margin:.4rem 0;color:#514738}
+.s2-swatch,a.card-scan.s2-mark{color:inherit;text-decoration-line:underline;text-underline-offset:.17em;text-decoration-thickness:.11em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.s2-swatch.s2-likely,a.card-scan.s2-mark.s2-likely{background:#ffd2cc;text-decoration-style:double;text-decoration-color:#922c22}
+.s2-swatch.s2-disputed,a.card-scan.s2-mark.s2-disputed{background:#ffebaa;text-decoration-style:dashed;text-decoration-color:#765500}
+.s2-swatch.s2-unlikely,a.card-scan.s2-mark.s2-unlikely{background:#d8eadb;text-decoration-style:solid;text-decoration-color:#26563b}
+.s2-swatch.s2-unknown,a.card-scan.s2-mark.s2-unknown{background:#ece9e0;text-decoration-style:dotted;text-decoration-color:#57534a}
+a.card-scan.s2-mark.s2-suppressed{background:none;color:inherit;text-decoration:none;pointer-events:none;cursor:text}
+.card-region.s2-region-suppressed{display:none}
+.s2-dialog{width:min(calc(100% - 1.5rem),34rem);max-width:calc(100% - 1.5rem);max-height:85vh;overflow:auto;padding:1rem;border:1px solid #6e6657;border-radius:.5rem}
+.s2-dialog::backdrop{background:rgba(0,0,0,.48)}.s2-warning{font-weight:600}
+.s2-dialog p{margin:.45rem 0}.s2-cards{padding-inline-start:1.25rem}.s2-cards li{margin-block:.6rem}
+.s2-dialog button,.s2-open-scan{display:inline-flex;align-items:center;min-height:44px;padding:.35rem .5rem;margin-block:.5rem;margin-inline-end:.6rem;box-sizing:border-box}
+.s2-open-scan{color:#164d71}.s2-panel :focus-visible,.s2-dialog :focus-visible,a.card-scan.s2-mark:focus-visible{outline:2px solid #075184;outline-offset:3px}
+@media(max-width:420px){.s2-panel{padding:.55rem}.s2-legend{display:grid;grid-template-columns:1fr;gap:.25rem}}

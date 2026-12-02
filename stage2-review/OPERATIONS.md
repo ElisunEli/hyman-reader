@@ -1,0 +1,4 @@
+# OCR review interface
+The UI uses only local CSS/JS and Stage 1 links. Card metadata comes from the November cards, assigned in Stage 1 renderer emission order after replaying and byte-matching each archived page. Multiple cards can share an anchor. A remains unchanged; B is opt-in. Unknown scores remain visible in Important mode.
+
+From this worktree, run `python3 -m http.server --bind 127.0.0.1 8000`; open `/v1/page-0005.html` or `/page-320.html`. The full build verifies the 1,276 archived pages and checks unchanged bytes after removing only Stage 2 insertions. Use `work/hyman-highlights-stage2/run.sh` in the original workspace to resume before the commit; checkpoints are in `verified-pages/` and `full-checkpoint.json`. The browser test covers both page formats over loopback. This is not an independent assessment of OCR accuracy. To roll back, use the untouched Stage 1 archive commit.
