@@ -1,0 +1,26 @@
+{
+  "state": "verified_local",
+  "base": "be6a5a7f454dfa8394691c0f269b5a79e88b4c61",
+  "stats": {
+    "candidates": 45031,
+    "already_applied": 0,
+    "exact_marks": 35478,
+    "exact_candidates": 38811,
+    "fallback_candidates": 3125,
+    "changed_pages": 1273,
+    "unlocalized": 3095,
+    "region_marks": 587,
+    "legacy_pages": 70,
+    "crops": 2542,
+    "asset_bytes": 407481292,
+    "site_bytes": 504508089
+  },
+  "coverage": 0.8618729319801914,
+  "target_met": true,
+  "target_minimum": 33774,
+  "verified_pages": 1276,
+  "sample_seed": 20261126,
+  "new_marks": 4959,
+  "sample_count": 20,
+  "published": false
+}
