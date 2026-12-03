@@ -1,0 +1,21 @@
+{
+  "cards": 198573,
+  "doubtful": 45031,
+  "notA": 10332,
+  "duplicate_same_fix": 1937,
+  "unlocalisable": 960,
+  "already_B": 1,
+  "candidates": 7434,
+  "applied": 0,
+  "gate": {
+    "drawn": 40,
+    "B": 33,
+    "A": 2,
+    "neither": 4,
+    "unresolved": 1,
+    "threshold": 36,
+    "pass": false,
+    "seed": 20261203,
+    "readings_sha256": "ea6a8903749daabb74ed374d7ae11da70dca6375253622bc7bd7a1ec83b58061"
+  }
+}

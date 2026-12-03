@@ -1,0 +1,70 @@
+{
+  "pass": true,
+  "base_commit": "028e3fa",
+  "scope": "full release",
+  "pages": 1276,
+  "changed_words": 0,
+  "markdown_mismatches": 0,
+  "pages_with_cards": 1273,
+  "highlight_links": 36065,
+  "pages_with_machine_fixes": 0,
+  "static_browser_targets": [
+    "v1/page-0005.html",
+    "v1/page-0071.html",
+    "v2/page-0072.html",
+    "v2/page-0191.html",
+    "page-320.html",
+    "v3/page-0037.html",
+    "v3/page-0219.html"
+  ],
+  "markdown_mismatching_pages": [],
+  "epub_spine_count": 5,
+  "epub_spine": [
+    {
+      "file": "text/title_page.xhtml",
+      "pages": 0
+    },
+    {
+      "file": "text/ch001.xhtml",
+      "pages": 0
+    },
+    {
+      "file": "text/ch002.xhtml",
+      "pages": 447
+    },
+    {
+      "file": "text/ch003.xhtml",
+      "pages": 415
+    },
+    {
+      "file": "text/ch004.xhtml",
+      "pages": 414
+    }
+  ],
+  "epub_pages": 1276,
+  "epub_text_mismatches": 0,
+  "epub_zip_integrity": true,
+  "sha256sums": true,
+  "gate": {
+    "drawn": 40,
+    "B": 33,
+    "A": 2,
+    "neither": 4,
+    "unresolved": 1,
+    "threshold": 36,
+    "pass": false,
+    "seed": 20261203,
+    "readings_sha256": "ea6a8903749daabb74ed374d7ae11da70dca6375253622bc7bd7a1ec83b58061",
+    "eligible": 7369
+  },
+  "card_counts": {
+    "cards": 198573,
+    "doubtful": 45031,
+    "notA": 10332,
+    "duplicate_same_fix": 1937,
+    "unlocalisable": 960,
+    "already_B": 1,
+    "candidates": 7434
+  },
+  "browser": "not run by static verifier"
+}
